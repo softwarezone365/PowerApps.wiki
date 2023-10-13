@@ -1,0 +1,3 @@
+In this blog post, we’ll explore how to count Power Apps Gallery Rows using the AllItemsCount property. We’ll insert a label to show the count of all gallery items and then implement the exact code for precise counting. Each step comes with images and clear instructions. By the end, you’ll master the display of the total number of items in any gallery. Let’s dive in!
+Road Full Post: [ How to Count Rows in Power Apps Gallery: A Step-by-Step Guide (softwarezone365.com)](https://softwarezone365.com/power-apps-gallery-rows-count)
+![Counting-Power-Apps-Gallery-Rows-1024x585](https://github.com/softwarezone365/PowerApps/assets/147700921/12f35054-9f11-4a97-b2dc-0a701b6dfaf7)
