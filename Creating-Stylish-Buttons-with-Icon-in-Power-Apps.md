@@ -17,8 +17,6 @@ Reddit: https://www.reddit.com/user/SoftwareZone365/comments/1797swg/creating_st
 
 Quora: https://qr.ae/pKtLku
 
-GitHub: Creating Stylish Buttons with Icon in Power Apps · softwarezone365/PowerApps Wiki (github.com)
-
 Instagram: https://www.instagram.com/p/Cydw-aFML06/?utm_source=ig_web_copy_link&igshid=MzRlODBiNWFlZA==
 
 Facebook: https://m.facebook.com/story.php?story_fbid=pfbid026F4QyCA6W4Dt1coX8k5xUD5A91nURiv2nwPffBJQegqeJdtQsHDCTR4A5P4jFdHBl&id=100083633251137&mibextid=ZbWKwL
