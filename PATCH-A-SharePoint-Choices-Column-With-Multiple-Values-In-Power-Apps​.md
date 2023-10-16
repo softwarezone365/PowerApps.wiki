@@ -16,8 +16,6 @@ Reddit: https://www.reddit.com/user/SoftwareZone365/comments/177bg80/patch_a_sha
 
 Quora: https://qr.ae/pKhl3c
 
-GitHub: https://github.com/softwarezone365/PowerApps/wiki
-
 Instagram: [https://www.instagram.com/p/CyW4h19NHeP/?utm_source=ig_web_copy_link&igshid=MzRlODBiNWFlZA==](https://www.instagram.com/p/CyW4h19NHeP/?utm_source=ig_web_copy_link&igshid=MzRlODBiNWFlZA%3D%3D)
 
 Facebook: https://m.facebook.com/story.php?story_fbid=pfbid026ncvJ4MfHKCCWiHNV2M6PWh7HQ1LU3y573EX3eSawmeYBX6H9Pvg8v8yEErMHagpl&id=100083633251137&mibextid=Nif5oz
