@@ -1,7 +1,5 @@
 Incorporating SVG images into Power Apps not only enhances the visual appeal but also significantly boosts performance. Compared to other formats, such as JPEG, SVGs stand out for various reasons. In this post, we’ll discuss why SVGs should be your top choice:
 
-[Read Full Post:](https://softwarezone365.com/using-svg-images-in-power-apps)
-
 View Post On: 
 
 LinkedIn:
@@ -27,3 +25,5 @@ https://www.instagram.com/p/Cycb-IsoiHz/?utm_source=ig_web_copy_link&igshid=MzRl
 Facebook:
 https://m.facebook.com/story.php?story_fbid=pfbid0eAVw8F5Wasyint3bfwjMqPn3ue5MBGxpjaKyqXAVpYKHiT9g8si2RtX1b92w3pG5l&id=100083633251137&mibextid=ZbWKwL
 ![](https://softwarezone365.com/wp-content/uploads/2023/10/Using-SVG-Images-in-Power-Apps-1-1024x585.png)
+
+[Read Full Post:](https://softwarezone365.com/using-svg-images-in-power-apps)
