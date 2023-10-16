@@ -2,6 +2,7 @@
 In this guide, we focus on creating Stylish Buttons with Icon in Power Apps, a design that stands out in modern applications. By using the Treeview feature to add a container, the author illustrates the precise steps to adjust the button’s dimensions, color, positioning, and adding an icon to achieve a refined look.
 
 Read Full Post: https://softwarezone365.com/stylish-buttons-power-apps
+
 View Post On:LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7119694674478477312
 
 Twitter: https://x.com/SoftwareZone365/status/1713939159818305991?s=20
