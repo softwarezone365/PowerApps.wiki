@@ -1,0 +1,2 @@
+In the modern application design, ensuring a seamless user experience is crucial. In situations where a form contains an extensive amount of questions or fields, presenting them all at once can overwhelm the user. “Multi-Page Forms in PowerApps” offers a solution to this issue. In this blog post, we walked through a step-by-step guide to creating multi-page forms within PowerApps, allowing for a more organized and user-friendly interface.
+Read Full Post: https://softwarezone365.com/powerapps-multi-page-forms
