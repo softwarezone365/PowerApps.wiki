@@ -2,6 +2,8 @@ Incorporating SVG images into Power Apps not only enhances the visual appeal but
 
 [Read Full Post:](https://softwarezone365.com/using-svg-images-in-power-apps)
 
+View Post On: 
+
 LinkedIn:
 https://www.linkedin.com/posts/softwarezone365_mastering-the-use-of-svg-images-in-power-activity-7119366028010139648-UG2K?utm_source=share&utm_medium=member_desktop
 
