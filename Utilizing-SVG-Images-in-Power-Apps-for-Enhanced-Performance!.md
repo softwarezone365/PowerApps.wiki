@@ -14,8 +14,6 @@ Reddit:
 https://www.reddit.com/user/SoftwareZone365/comments/178wcq3/utilizing_svg_images_in_power_apps_for_enhanced/?utm_source=share&utm_medium=web2x&context=3
 Quora:
 https://qr.ae/pKtcsb
-GitHub:
-Utilizing SVG Images in Power Apps for Enhanced Performance! · softwarezone365/PowerApps Wiki (github.com)
 Instagram:
 https://www.instagram.com/p/Cycb-IsoiHz/?utm_source=ig_web_copy_link&igshid=MzRlODBiNWFlZA==
 Facebook:
