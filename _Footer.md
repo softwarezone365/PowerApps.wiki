@@ -8,7 +8,7 @@ LinkedIn:
 https://www.linkedin.com/posts/softwarezone365_learn-how-to-patch-sharepoint-choices-with-activity-7118721635246850048-DriC?utm_source=share&utm_medium=member_desktop
 
 Twitter:
-https://x.com/365_zone40741/status/1713592739781328896?s=20
+ https://x.com/365_zone40741/status/1713592739781328896?s=20
 
 Medium:
 https://medium.com/@SoftwareZone365/how-to-patch-a-sharepoint-choices-column-in-power-apps-b898b16715ed
