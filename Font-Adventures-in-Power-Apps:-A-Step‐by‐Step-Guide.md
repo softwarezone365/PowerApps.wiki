@@ -11,6 +11,7 @@ Medium: https://medium.com/@SoftwareZone365/font-adventures-in-power-apps-a-step
 Pinterest: https://pin.it/2Ms69Pd
 
 Reddit: https://www.reddit.com/user/SoftwareZone365/comments/179e7km/font_adventures_in_power_apps_a_stepbystep_guide/utm_source=share&utm_medium=web2x&context=3
+
 Quora: https://qr.ae/pKnRhl
 
 Instagram: https://www.instagram.com/p/CyeLcLLsFJi/?utm_source=ig_web_copy_link&igshid=MzRlODBiNWFlZA==
