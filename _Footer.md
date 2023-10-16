@@ -25,13 +25,8 @@ https://github.com/softwarezone365/PowerApps/wiki
 Instagram:
 https://www.instagram.com/p/CyW4h19NHeP/?utm_source=ig_web_copy_link&igshid=MzRlODBiNWFlZA==
 
-Facebook:[[[[https://m.facebook.com/story.php?story_fbid=pfbid026ncvJ4MfHKCCWiHNV2M6PWh7HQ1LU3y573EX3eSawmeYBX6H9Pvg8v8yEErMHagpl&id=100083633251137&mibextid=Nif5oz
-![](https://softwarezone365.com/wp-content/uploads/2023/10/How-to-PATCH-a-SharePoint-Choices-Column-in-Power-Apps-1024x585.png)
-](https://m.facebook.com/story.php?story_fbid=pfbid026ncvJ4MfHKCCWiHNV2M6PWh7HQ1LU3y573EX3eSawmeYBX6H9Pvg8v8yEErMHagpl&id=100083633251137&mibextid=Nif5oz)](https://m.facebook.com/story.php?story_fbid=pfbid026ncvJ4MfHKCCWiHNV2M6PWh7HQ1LU3y573EX3eSawmeYBX6H9Pvg8v8yEErMHagpl&id=100083633251137&mibextid=Nif5oz)
-](https://m.facebook.com/story.php?story_fbid=pfbid026ncvJ4MfHKCCWiHNV2M6PWh7HQ1LU3y573EX3eSawmeYBX6H9Pvg8v8yEErMHagpl&id=100083633251137&mibextid=Nif5oz)
-](https://m.facebook.com/story.php?story_fbid=pfbid0276RSZZf8HcMhSBgsv9L3jWp3m1xTgXun6eF8eEXL1c2vHmQsk3ckCe2PZK5JrzyXl&id=100083633251137&mibextid=ZbWKwL)
-
-
+Facebook:
+https://m.facebook.com/story.php?story_fbid=pfbid026ncvJ4MfHKCCWiHNV2M6PWh7HQ1LU3y573EX3eSawmeYBX6H9Pvg8v8yEErMHagpl&id=100083633251137&mibextid=Nif5oz
 
 
 
