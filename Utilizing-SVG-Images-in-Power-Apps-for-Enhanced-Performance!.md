@@ -17,7 +17,6 @@ Reddit:
 https://www.reddit.com/user/SoftwareZone365/comments/178wcq3/utilizing_svg_images_in_power_apps_for_enhanced/?utm_source=share&utm_medium=web2x&context=3
 
 Quora:
-
 https://qr.ae/pKtcsb
 
 Instagram:
