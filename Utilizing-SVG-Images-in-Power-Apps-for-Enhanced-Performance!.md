@@ -27,3 +27,4 @@ https://m.facebook.com/story.php?story_fbid=pfbid0eAVw8F5Wasyint3bfwjMqPn3ue5MBG
 ![](https://softwarezone365.com/wp-content/uploads/2023/10/Using-SVG-Images-in-Power-Apps-1-1024x585.png)
 
 [Read Full Post:](https://softwarezone365.com/using-svg-images-in-power-apps)
+
