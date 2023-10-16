@@ -17,8 +17,6 @@ Reddit: https://www.reddit.com/user/SoftwareZone365/comments/178e991/unleashing_
 
 Quora: https://qr.ae/pKtSVL
 
-GitHub: https://github.com/softwarezone365/PowerApps/wiki/Unleashing-Business-Potential-with-Microsoft%E2%80%99s-Power-Platform
-
 Instagram: https://www.instagram.com/p/Cya5kBaMFzQ/?utm_source=ig_web_button_share_sheet&igshid=MzRlODBiNWFlZA==
 
 Facebook: https://m.facebook.com/story.php?story_fbid=pfbid0VZC1WQnpEpwCnaVxtprXvsQztMcKHKbckubQigrcz7B79VtTMz1inMQSuHxhTR7Tl&id=100083633251137&mibextid=ZbWKwL
