@@ -3,7 +3,9 @@ In this guide, we focus on creating Stylish Buttons with Icon in Power Apps, a d
 
 Read Full Post: https://softwarezone365.com/stylish-buttons-power-apps
 
-View Post On:LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7119694674478477312
+View Post On:
+
+LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7119694674478477312
 
 Twitter: https://x.com/SoftwareZone365/status/1713939159818305991?s=20
 
