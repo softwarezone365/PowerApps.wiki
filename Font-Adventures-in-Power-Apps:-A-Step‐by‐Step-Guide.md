@@ -1,0 +1,2 @@
+This guide takes readers on an exciting journey to explore and integrate custom fonts in Power Apps. By following a step-by-step approach, one can easily set up a font exploration tool using a Vertical Blank Gallery.
+Read Full Post: https://softwarezone365.com/how-to-use-custom-fonts-in-power-apps
