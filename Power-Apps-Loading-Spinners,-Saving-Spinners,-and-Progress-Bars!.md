@@ -11,7 +11,9 @@ Twitter: https://x.com/SoftwareZone365/status/1715112859490034137?s=20
 Medium: https://medium.com/@SoftwareZone365/power-apps-loading-spinners-saving-spinners-and-progress-bars-a25e4a61853e
 
 Pinterest: https://pin.it/4Ik6rYo
+
 Reddit: https://www.reddit.com/user/SoftwareZone365/comments/17btt2p/power_apps_loading_spinners_saving_spinners_and/?utm_source=share&utm_medium=web2x&context=3
+
 Quora: https://qr.ae/pKvMCf
 
 Instagram: https://www.instagram.com/p/CymFf2Msf7c/?utm_source=ig_web_copy_link
