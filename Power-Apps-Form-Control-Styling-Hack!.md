@@ -11,6 +11,7 @@ Medium: https://medium.com/@SoftwareZone365/power-apps-form-control-styling-hack
 Pinterest: https://pin.it/4MCExPT
 
 Reddit: https://www.reddit.com/user/SoftwareZone365/comments/17bkf73/power_apps_form_control_styling_hack/?utm_source=share&utm_medium=web2x&context=3
+
 Quora: https://qr.ae/pKvAY2
 
 Instagram: https://www.instagram.com/p/CylXcJtsrL6/?utm_source=ig_web_copy_link
