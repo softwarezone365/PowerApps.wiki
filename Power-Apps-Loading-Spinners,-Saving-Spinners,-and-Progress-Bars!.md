@@ -18,6 +18,6 @@ Quora: https://qr.ae/pKvMCf
 
 Instagram: https://www.instagram.com/p/CymFf2Msf7c/?utm_source=ig_web_copy_link
 
-Facebook: https://m.facebook.com/story.php?story_fbid=pfbid0wHYni3SbcD4b4TfkgRZDNJBZXBdmtbQnEvEU19rzdnpiPHC66Jzdqo1WyvZFXoHil&id=100083633251137&mibextid=ZbWKwL
+Facebook: https://m.facebook.com/story.php?story_fbid=pfbid02RTYufbRfiEPLUSDgKrXkzqYUw125hjwnDf2NUcwJMkWtmzqD9uEJ92d9VK26Lvdkl&id=100083633251137&mibextid=ZbWKwL
 
 ![](https://softwarezone365.com/wp-content/uploads/2023/10/Power-Apps-Loading-Spinners-Saving-Spinners-and-Progress-Bars--1024x585.png)
