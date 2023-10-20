@@ -1,0 +1,3 @@
+The article delves into the concept of delegation in Power Apps, particularly when integrated with SharePoint. It emphasizes the significance of server-side operations, especially for extensive datasets. With a step-by-step guide, readers can understand how to effectively use and test delegation, ensuring optimal performance.
+Read Full Post: https://softwarezone365.com/delegation-in-power-apps-sharepoint-guide
+![](https://softwarezone365.com/wp-content/uploads/2023/10/Understanding-Delegation-in-Power-Apps-with-SharePoint-768x439.png)
