@@ -1,0 +1,4 @@
+This blog post details two distinct methods to filter Power Apps galleries by the current user. The first method demonstrates how to use the Filter function based on the user’s email, whereas the second method delves into granting individual user permissions in SharePoint, ensuring each user accesses only their own records.Power Apps Gallery Filtering by Current User is a crucial feature for many businesses that use SharePoint. This method enables targeted data views based on individual users, ensuring a personalized and efficient user experience.
+Read Full Post:  https://softwarezone365.com/power-apps-guide-filtering-galleries-by-current-user-in-two-ways
+
+![](https://softwarezone365.com/wp-content/uploads/2023/10/Power-Apps-Guide-Filtering-Galleries-by-Current-User-in-Two-Ways.png)
