@@ -1,0 +1,3 @@
+This blog post offers a step-by-step guide on how to build a Power App for Issue Tracking, starting with acquiring browser and O/S details through the Power Apps Host Object. It then demonstrates the process of creating a new SharePoint list for the app, detailing the necessary columns and their configurations.
+Read Full Post: https://softwarezone365.com/power-app-issue-tracking
+![](https://softwarezone365.com/wp-content/uploads/2023/10/Building-a-Power-App-for-Issue-Tracking.png)
