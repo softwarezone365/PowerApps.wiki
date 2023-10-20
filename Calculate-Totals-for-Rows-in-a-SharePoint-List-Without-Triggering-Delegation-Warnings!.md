@@ -12,8 +12,7 @@ Medium: https://medium.com/@SoftwareZone365/calculate-totals-for-rows-in-a-share
 
 Pinterest: https://pin.it/a6gsfmV
 
-Reddit: https://www.reddit.com/user/SoftwareZone365/comments/17cb5w4/calculate_totals_for_rows_in_a_sharepoint_list/?
-utm_source=share&utm_medium=web2x&context=3
+Reddit: https://www.reddit.com/user/SoftwareZone365/comments/17cb5w4/calculate_totals_for_rows_in_a_sharepoint_list/
 
 Quora: https://qr.ae/pKvxFZ
 
