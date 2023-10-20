@@ -1,0 +1,3 @@
+When working with Power Apps, one may encounter the SharePoint Delegation Warning. This article provides a practical workaround for this common issue, ensuring accurate data handling even with large SharePoint lists. Using the SUM function in Power Apps connected to SharePoint can sometimes yield delegation warnings, especially when the list surpasses 2,000 rows. Let’s dive into the Power Apps SharePoint Delegation Warning Workaround.
+Read Full Post: https://softwarezone365.com/power-apps-sharepoint-delegation-warning-workaround
+![](https://softwarezone365.com/wp-content/uploads/2023/10/Calculate-Totals-for-Rows-in-a-SharePoint-List-Without-Triggering-Delegation-Warnings.png)
